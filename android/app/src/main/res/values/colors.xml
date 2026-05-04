@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#8A57FA</color>
+    <color name="colorPrimaryDark">#2D1867</color>
+    <color name="colorAccent">#8A57FA</color>
+    <color name="syntra_purple">#8A57FA</color>
+    <color name="syntra_dark_bg">#17181C</color>
+    <color name="ic_launcher_background">#17181C</color>
+</resources>
